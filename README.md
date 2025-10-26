@@ -9,7 +9,7 @@
 ## 🚀 Quick Start
 
 ### Open in Colab (recommended)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1krxadAmN6R6Chpq0su5nXRE3qkFkVeK4?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aeturrell/coding-for-economists/blob/main/data-databases.ipynb#scrollTo=84e0f356)
 
 1.  Click the badge above $\to$ **File $\to$ Save a copy in Drive**
     
